@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  transition: all 0.3s ease;
+}
+
+/* Text selection */
+::selection {
+  background: #14b8a6;
+  color: white;
+}
+
+/* Placeholder styling */
+::placeholder {
+  color: #94a3b8;
+}
+
+/* Focus visible */
+:focus-visible {
+  outline: 2px solid #14b8a6;
+  outline-offset: 2px;
+}
